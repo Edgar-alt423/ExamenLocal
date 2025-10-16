@@ -1,0 +1,100 @@
+body{
+    background: linear-gradient(90deg, #000000c2, #ffffff);
+}
+
+.titulos{
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.barra-init{
+    background-color: antiquewhite;
+}
+
+.barra-media{
+
+    padding-right: 10%;
+}
+
+a{
+    padding-left: 25%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: medium;
+}
+
+.inicio-init{
+    padding-top: 50%;
+    align-self: center;
+}
+
+p{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+}
+
+h2{
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.formulario-desi{
+    padding-top: 20%;
+    align-content: center;
+}
+
+.forms-conf{
+    padding-left: 45%;
+    padding-right: 45%;
+    padding-top: 2%;
+}
+
+
+button {
+  background: linear-gradient(90deg, #1976d2, #0d47a1);
+  color: white;
+  border-radius: 30px;
+  padding: 0.9rem 1.2rem;
+  font-size: 1.05rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  display: block;
+  margin: 0 auto; 
+}
+
+button:hover {
+  background: linear-gradient(90deg, #0d47a1, #1565c0);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+}
+
+label {
+  font-weight: bold;
+  color: #0d47a1;
+  margin-bottom: 0.3rem;
+  display: inline-block;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+span {
+  color: #27f0f77c;
+  font-size: 0.95rem;
+  margin-left: 5px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: lighter;
+}
+
+input{
+    padding: 0.7rem;
+    border-radius: 8px;
+    border: 2px solid #00000080;
+    background-color: #f9fcff;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+input:focus {
+  border-color: #000000;
+  background-color: #e3f2fd;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.4);
+}

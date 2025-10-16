@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="css/estilos.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Descripción del sitio web...">
+        <title>Formulario</title>
+        </head>
+
+        <body>
+
+        <header>
+            <div class="barra-init">
+                <div><h1 class="titulos">Forms</h1></div>
+            </div>
+        </header>
+
+        <nav class="barra-media">
+            <a href="#init">Inicio</a>
+            <a href="#formu">Formulario</a>
+            <a href="#serv">Info</a>
+        </nav>
+
+        <main>
+            <article class="inicio-init">
+                <h2 id="init">Informacion general</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempora ad ullam non culpa ex qui. Nesciunt necessitatibus, eveniet ipsa quis rem facilis, placeat ea tempora unde tempore maxime, id dolores.</p>
+            </article>
+
+            
+            <form id="formu" class="formulario-desi">
+                <h2>Completa tu Info</h2>
+                <div class="forms-conf">
+                    <label for="nombre">Nombre:</label>
+                    <span id="nombreGuardado"></span><br>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="forms-conf">
+                    <label for="email">Email:</label>
+                    <span id="emailGuardado"></span><br>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="forms-conf">
+                    <label for="edad">Edad:</label>
+                    <span id="edadGuardado"></span><br>
+                    <input type="number" id="edad" name="edad" min="18" max="100" required>
+                </div>
+
+                <div class="forms-conf">
+                    <label for="pais">País:</label>
+                    <span id="paisGuardado"></span><br>
+                    <input type="text" id="pais" name="pais" placeholder="Escribe tu país" required>
+                </div>
+
+                <div class="forms-conf"><button type="submit" id="guardarBtn">Enviar</button></div>
+            </form>
+
+            <footer id="serv">
+
+            </footer>
+
+        </main>
+
+        <script src="javascript/app.js"></script>
+        </body>
+</html>
